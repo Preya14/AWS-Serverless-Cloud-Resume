@@ -3,7 +3,6 @@
 A personal cloud-hosted resume website built end-to-end on **AWS** using **serverless architecture**, **Infrastructure as Code (AWS SAM)**, automated **unit testing**, and **CI/CD pipelines (GitHub Actions)**.
 
 - **Live Demo:** [Click here](https://d24i2kotq1poa0.cloudfront.net)
-- **Repository:** [Preya14/AWS-Serverless-Cloud-Resume](https://github.com/Preya14/AWS-Serverless-Cloud-Resume)
 
 ---
 
